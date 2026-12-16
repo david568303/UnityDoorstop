@@ -1,3 +1,11 @@
+# CarX Drift Racing Online 2
+
+**UnityDoorstop 4.6.0-carx.1-4-g26b7808** Fork\
+(based on [NeighTools/UnityDoorstop 1c3ece1](https://github.com/NeighTools/UnityDoorstop/commit/1c3ece1f1e6c20f4aa74d5402baabf8a0098d282))\
+for\
+**[BepInEx 6.0.0-be.791+b782da4](https://builds.bepinex.dev/projects/bepinex_be/791)**\
+— used by [CarX-Modding](https://github.com/david568303/CarX-Modding)
+
 > This branch contains the Windows IL2CPP compatibility changes documented in
 > [COMPATIBILITY.md](COMPATIBILITY.md). Use `build-msvc.ps1 -Release` to build with
 > existing Visual Studio tools without installing a compiler or xmake.
